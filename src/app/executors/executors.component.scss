@@ -1,0 +1,29 @@
+.executors-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  table-layout: auto;   // allow natural content widths
+
+  th, td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th { background: #f4f4f4; }
+
+  .nowrap { white-space: nowrap; }
+}
+
+/* keep buttons/links compact */
+.btn-link {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #222;
+  background: #eee;
+}
+.btn-link:hover { background: #e2e2e2; }

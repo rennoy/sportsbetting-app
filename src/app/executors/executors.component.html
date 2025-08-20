@@ -1,0 +1,27 @@
+<h2>Executors</h2>
+
+<table class="executors-table fit">
+  <thead>
+    <tr>
+      <th>Market</th>
+      <th>Outcome</th>
+      <th>Exchange</th>
+      <th>Order Book</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let ex of executors">
+      <td class="nowrap">{{ ex.internalMarketId }}</td>
+      <td class="nowrap">{{ ex.outcome }}</td>
+      <td class="nowrap">{{ ex.exchange }}</td>
+      <td>
+        <a
+          class="btn-link"
+          [routerLink]="['/executors', ex.id]"
+          [queryParams]="{ m: ex.internalMarketId, o: ex.outcome, x: ex.exchange }"
+          >View</a
+        >
+      </td>
+    </tr>
+  </tbody>
+</table>

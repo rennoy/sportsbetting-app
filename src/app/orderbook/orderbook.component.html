@@ -1,0 +1,50 @@
+<div class="ob-header">
+  <div>
+    <div class="label">Market</div>
+    <div class="value">{{ m || book?.internalMarketId }}</div>
+  </div>
+  <div>
+    <div class="label">Outcome</div>
+    <div class="value">{{ o || book?.outcome }}</div>
+  </div>
+  <div>
+    <div class="label">Exchange</div>
+    <div class="value">{{ x || 'Polymarket / Betfair' }}</div>
+  </div>
+  <div class="spacer"></div>
+  <a routerLink="/executors" class="btn-link">← Back</a>
+</div>
+
+<div *ngIf="loading" class="mt">Loading order book…</div>
+<div *ngIf="error" class="mt error">{{ error }}</div>
+
+<div *ngIf="book && !loading" class="grid">
+  <div>
+    <h3>Bids</h3>
+    <table class="book-table fit">
+      <thead>
+        <tr><th>Price</th><th>Size</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let b of book.bids">
+          <td class="mono right">{{ b.price }}</td>
+          <td class="mono right">{{ b.quote.normalizedSize }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <h3>Asks</h3>
+    <table class="book-table fit">
+      <thead>
+        <tr><th>Price</th><th>Size</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let a of book.asks">
+          <td class="mono right">{{ a.price }}</td>
+          <td class="mono right">{{ a.quote.normalizedSize }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

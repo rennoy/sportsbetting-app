@@ -1,0 +1,42 @@
+.ob-header {
+  display: flex; gap: 20px; align-items: center; margin-bottom: 12px;
+  .label { font-size: 12px; color: #666; }
+  .value { font-weight: 600; }
+  .spacer { flex: 1; }
+}
+
+.mt { margin-top: 12px; }
+.error { color: #b00020; }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+
+  th, td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+  }
+  th { background: #f4f4f4; text-align: right; }
+  th:first-child, td:first-child { text-align: right; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .right { text-align: right; white-space: nowrap; }
+}
+
+/* link style reused */
+.btn-link {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #222;
+  background: #eee;
+}
+.btn-link:hover { background: #e2e2e2; }
